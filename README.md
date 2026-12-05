@@ -24,6 +24,10 @@ I teach how to set up and work with AI agents, in one-to-one sessions and in wor
 
 The site also collects other things I have made: sample online shops (fifteen layouts across five categories, built as samples rather than client work), video channels made with AI, writing, and small games and experiments.
 
+## How I build
+
+Every product and channel I work on is run by four models that split the work: Claude, Gemini, GPT, and Grok. Claude orchestrates the multi-agent stack. Grok handles market research on X, and image and video production.
+
 ## How I work
 
 These are the rules I publish on the site:
